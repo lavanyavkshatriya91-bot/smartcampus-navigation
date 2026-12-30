@@ -1,0 +1,47 @@
+[
+  {
+    "id": "per-1",
+    "fullName": "Dr. Kavya Rao",
+    "title": "Professor & AI Lab Lead",
+    "department": "Computer Science",
+    "email": "k.rao@horizon.edu",
+    "roomId": "room-a-204",
+    "aliases": ["rao", "dr rao", "ai professor"]
+  },
+  {
+    "id": "per-2",
+    "fullName": "Prof. Arvind Menon",
+    "title": "Head of Department",
+    "department": "Computer Science",
+    "email": "a.menon@horizon.edu",
+    "roomId": "room-a-office",
+    "aliases": ["menon", "hod cs", "cs head"]
+  },
+  {
+    "id": "per-3",
+    "fullName": "Dr. Meera Iyer",
+    "title": "Associate Professor",
+    "department": "Physics",
+    "email": "m.iyer@horizon.edu",
+    "roomId": "room-b-phys",
+    "aliases": ["iyer", "physics prof"]
+  },
+  {
+    "id": "per-4",
+    "fullName": "Elena Gomez",
+    "title": "Admissions Advisor",
+    "department": "Administration",
+    "email": "e.gomez@horizon.edu",
+    "roomId": "room-c-help",
+    "aliases": ["admissions", "elena", "help desk"]
+  },
+  {
+    "id": "per-5",
+    "fullName": "Dr. Vikram Patel",
+    "title": "Chief Librarian",
+    "department": "Library",
+    "email": "v.patel@horizon.edu",
+    "roomId": "room-b-lib",
+    "aliases": ["librarian", "patel"]
+  }
+]

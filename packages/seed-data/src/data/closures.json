@@ -1,0 +1,24 @@
+[
+  {
+    "id": "cls-1",
+    "targetType": "edge",
+    "targetId": "e-a2-cor-east",
+    "title": "Block A Floor 2 East Corridor Maintenance",
+    "reason": "Ceiling panel and flooring maintenance closed the east corridor between the central lobby and Computer Lab A-205. Detour via Building B and the Floor 2 Skybridge.",
+    "severity": "blocked",
+    "startsAt": "2026-12-30T06:00:00Z",
+    "endsAt": "2026-12-31T20:00:00Z",
+    "isActive": true
+  },
+  {
+    "id": "cls-2",
+    "targetType": "edge",
+    "targetId": "e-skybridge-ab",
+    "title": "Floor 2 Skybridge Inspection (Optional Toggle)",
+    "reason": "Scheduled structural glass inspection closes the A–B skybridge on Floor 2.",
+    "severity": "blocked",
+    "startsAt": "2026-12-30T08:00:00Z",
+    "endsAt": "2026-12-30T23:00:00Z",
+    "isActive": false
+  }
+]

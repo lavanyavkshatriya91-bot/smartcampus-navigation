@@ -1,0 +1,20 @@
+{
+  "name": "smart-campus-navigator",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Indoor & outdoor Smart Campus Navigation platform (2D, 3D, Voice, AR, PWA, Admin)",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @scn/shared-types && npm run build -w @scn/seed-data && npm run build -w @scn/shared-routing && npm run build -w @scn/api && npm run build -w @scn/web",
+    "test": "npm run test -w @scn/shared-routing",
+    "dev:api": "npm run dev -w @scn/api",
+    "dev:web": "npm run dev -w @scn/web",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}

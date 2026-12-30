@@ -1,0 +1,26 @@
+{
+  "name": "@scn/shared-routing",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test dist/__tests__/router.test.js"
+  },
+  "dependencies": {
+    "@scn/shared-types": "*"
+  },
+  "devDependencies": {
+    "@scn/seed-data": "*",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.4.5"
+  }
+}

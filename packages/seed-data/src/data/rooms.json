@@ -1,0 +1,309 @@
+[
+  {
+    "id": "room-a-101", "buildingId": "bldg-a", "floorId": "bldg-a-f1", "floorLevel": 1, "navNodeId": "n-a1-101",
+    "code": "A-101", "name": "Lecture Hall A-101", "category": "classroom", "department": "Computer Science",
+    "aliases": ["cs lecture", "room 101", "a101"],
+    "centerM": { "x": -58, "y": 40 },
+    "polygonM": [{ "x": -68, "y": 33 }, { "x": -48, "y": 33 }, { "x": -48, "y": 48 }, { "x": -68, "y": 48 }],
+    "isAccessible": true, "capacity": 80, "hours": "08:00 – 20:00", "isFreeRoomCandidate": true
+  },
+  {
+    "id": "room-a-102", "buildingId": "bldg-a", "floorId": "bldg-a-f1", "floorLevel": 1, "navNodeId": "n-a1-102",
+    "code": "A-102", "name": "Lecture Hall A-102", "category": "classroom", "department": "Computer Science",
+    "aliases": ["room 102", "a102"],
+    "centerM": { "x": -58, "y": 22 },
+    "polygonM": [{ "x": -68, "y": 14 }, { "x": -48, "y": 14 }, { "x": -48, "y": 27 }, { "x": -68, "y": 27 }],
+    "isAccessible": true, "capacity": 60, "hours": "08:00 – 20:00", "isFreeRoomCandidate": true
+  },
+  {
+    "id": "room-a-syslab", "buildingId": "bldg-a", "floorId": "bldg-a-f1", "floorLevel": 1, "navNodeId": "n-a1-syslab",
+    "code": "A-103", "name": "Systems Lab", "category": "lab", "department": "Computer Science",
+    "aliases": ["os lab", "networking lab", "systems"],
+    "centerM": { "x": -34, "y": 40 },
+    "polygonM": [{ "x": -44, "y": 33 }, { "x": -22, "y": 33 }, { "x": -22, "y": 48 }, { "x": -44, "y": 48 }],
+    "isAccessible": true, "capacity": 40, "hours": "08:30 – 20:30"
+  },
+  {
+    "id": "room-a-office", "buildingId": "bldg-a", "floorId": "bldg-a-f1", "floorLevel": 1, "navNodeId": "n-a1-office",
+    "code": "A-104", "name": "CS Department Office", "category": "office", "department": "Computer Science",
+    "aliases": ["cs dept", "hod office", "engineering office"],
+    "centerM": { "x": -36, "y": 19 },
+    "polygonM": [{ "x": -44, "y": 12 }, { "x": -30, "y": 12 }, { "x": -30, "y": 26 }, { "x": -44, "y": 26 }],
+    "isAccessible": true, "capacity": 12, "hours": "09:00 – 17:30"
+  },
+  {
+    "id": "room-a-wc1", "buildingId": "bldg-a", "floorId": "bldg-a-f1", "floorLevel": 1, "navNodeId": "n-a1-wc",
+    "code": "A-W1", "name": "Washrooms A-F1 (Accessible)", "category": "washroom", "department": "Facilities",
+    "aliases": ["restroom", "toilet", "bathroom", "wc"],
+    "centerM": { "x": -24, "y": 43 },
+    "polygonM": [{ "x": -28, "y": 38 }, { "x": -21, "y": 38 }, { "x": -21, "y": 48 }, { "x": -28, "y": 48 }],
+    "isAccessible": true, "hours": "07:00 – 22:00"
+  },
+  {
+    "id": "room-a-fa1", "buildingId": "bldg-a", "floorId": "bldg-a-f1", "floorLevel": 1, "navNodeId": "n-a1-entrance-s",
+    "code": "A-FA1", "name": "First Aid Station A1", "category": "first_aid", "department": "Safety",
+    "aliases": ["medical", "first aid", "clinic"],
+    "centerM": { "x": -46, "y": 14 },
+    "polygonM": [{ "x": -48, "y": 11 }, { "x": -42, "y": 11 }, { "x": -42, "y": 17 }, { "x": -48, "y": 17 }],
+    "isAccessible": true, "hours": "24/7", "isEmergencyTarget": true
+  },
+  {
+    "id": "room-a-exit-s", "buildingId": "bldg-a", "floorId": "bldg-a-f1", "floorLevel": 1, "navNodeId": "n-a1-exit-s",
+    "code": "EX-A", "name": "Emergency Exit A (South)", "category": "exit", "department": "Safety",
+    "aliases": ["exit a", "fire exit"],
+    "centerM": { "x": -60, "y": 11 },
+    "polygonM": [{ "x": -63, "y": 9 }, { "x": -57, "y": 9 }, { "x": -57, "y": 13 }, { "x": -63, "y": 13 }],
+    "isAccessible": true, "hours": "24/7", "isEmergencyTarget": true
+  },
+  {
+    "id": "room-a-201", "buildingId": "bldg-a", "floorId": "bldg-a-f2", "floorLevel": 2, "navNodeId": "n-a2-201",
+    "code": "A-201", "name": "Smart Classroom A-201", "category": "classroom", "department": "Computer Science",
+    "aliases": ["room 201", "a201"],
+    "centerM": { "x": -58, "y": 40 },
+    "polygonM": [{ "x": -68, "y": 33 }, { "x": -48, "y": 33 }, { "x": -48, "y": 48 }, { "x": -68, "y": 48 }],
+    "isAccessible": true, "capacity": 70, "hours": "08:00 – 20:00", "isFreeRoomCandidate": true
+  },
+  {
+    "id": "room-a-202", "buildingId": "bldg-a", "floorId": "bldg-a-f2", "floorLevel": 2, "navNodeId": "n-a2-202",
+    "code": "A-202", "name": "Design Studio A-202", "category": "classroom", "department": "Design",
+    "aliases": ["studio", "a202"],
+    "centerM": { "x": -58, "y": 22 },
+    "polygonM": [{ "x": -68, "y": 14 }, { "x": -48, "y": 14 }, { "x": -48, "y": 27 }, { "x": -68, "y": 27 }],
+    "isAccessible": true, "capacity": 45, "hours": "08:00 – 21:00", "isFreeRoomCandidate": true
+  },
+  {
+    "id": "room-a-ailab", "buildingId": "bldg-a", "floorId": "bldg-a-f2", "floorLevel": 2, "navNodeId": "n-a2-ailab",
+    "code": "A-203", "name": "AI & Robotics Lab", "category": "lab", "department": "Artificial Intelligence",
+    "aliases": ["ai lab", "robotics", "ml lab"],
+    "centerM": { "x": -34, "y": 40 },
+    "polygonM": [{ "x": -44, "y": 33 }, { "x": -22, "y": 33 }, { "x": -22, "y": 48 }, { "x": -44, "y": 48 }],
+    "isAccessible": true, "capacity": 35, "hours": "08:30 – 21:00"
+  },
+  {
+    "id": "room-a-204", "buildingId": "bldg-a", "floorId": "bldg-a-f2", "floorLevel": 2, "navNodeId": "n-a2-204",
+    "code": "A-204", "name": "Faculty Cabin A-204", "category": "office", "department": "Computer Science",
+    "aliases": ["dr rao", "faculty office", "a204"],
+    "centerM": { "x": -36, "y": 19 },
+    "polygonM": [{ "x": -44, "y": 12 }, { "x": -30, "y": 12 }, { "x": -30, "y": 26 }, { "x": -44, "y": 26 }],
+    "isAccessible": true, "capacity": 6, "hours": "09:00 – 18:00"
+  },
+  {
+    "id": "room-a-wc2", "buildingId": "bldg-a", "floorId": "bldg-a-f2", "floorLevel": 2, "navNodeId": "n-a2-wc",
+    "code": "A-W2", "name": "Washrooms A-F2 (Accessible)", "category": "washroom", "department": "Facilities",
+    "aliases": ["restroom", "toilet", "bathroom", "wc"],
+    "centerM": { "x": -24, "y": 43 },
+    "polygonM": [{ "x": -28, "y": 38 }, { "x": -21, "y": 38 }, { "x": -21, "y": 48 }, { "x": -28, "y": 48 }],
+    "isAccessible": true, "hours": "07:00 – 22:00"
+  },
+  {
+    "id": "room-a-complab", "buildingId": "bldg-a", "floorId": "bldg-a-f2", "floorLevel": 2, "navNodeId": "n-a2-205",
+    "code": "A-205", "name": "Computer Lab", "category": "lab", "department": "Computer Science",
+    "aliases": ["computer lab", "comp lab", "cs lab", "a205", "a-205", "block a floor 2", "programming lab"],
+    "centerM": { "x": -25, "y": 19 },
+    "polygonM": [{ "x": -29, "y": 12 }, { "x": -21, "y": 12 }, { "x": -21, "y": 26 }, { "x": -29, "y": 26 }],
+    "isAccessible": true, "capacity": 50, "hours": "08:00 – 21:00"
+  },
+
+  {
+    "id": "room-b-lib", "buildingId": "bldg-b", "floorId": "bldg-b-f1", "floorLevel": 1, "navNodeId": "n-b1-lib",
+    "code": "B-100", "name": "Main Library", "category": "library", "department": "Library",
+    "aliases": ["books", "central library", "reading"],
+    "centerM": { "x": 54, "y": 40 },
+    "polygonM": [{ "x": 42, "y": 32 }, { "x": 68, "y": 32 }, { "x": 68, "y": 48 }, { "x": 42, "y": 48 }],
+    "isAccessible": true, "capacity": 180, "hours": "08:00 – 22:00"
+  },
+  {
+    "id": "room-b-101", "buildingId": "bldg-b", "floorId": "bldg-b-f1", "floorLevel": 1, "navNodeId": "n-b1-101",
+    "code": "B-101", "name": "Study Room B-101", "category": "study_room", "department": "Library",
+    "aliases": ["free room", "group study", "b101"],
+    "centerM": { "x": 34, "y": 40 },
+    "polygonM": [{ "x": 28, "y": 33 }, { "x": 41, "y": 33 }, { "x": 41, "y": 48 }, { "x": 28, "y": 48 }],
+    "isAccessible": true, "capacity": 10, "hours": "08:00 – 22:00", "isFreeRoomCandidate": true
+  },
+  {
+    "id": "room-b-phys", "buildingId": "bldg-b", "floorId": "bldg-b-f1", "floorLevel": 1, "navNodeId": "n-b1-phys",
+    "code": "B-102", "name": "Physics Lab", "category": "lab", "department": "Physics",
+    "aliases": ["optics lab", "physics"],
+    "centerM": { "x": 54, "y": 19 },
+    "polygonM": [{ "x": 42, "y": 12 }, { "x": 68, "y": 12 }, { "x": 68, "y": 26 }, { "x": 42, "y": 26 }],
+    "isAccessible": true, "capacity": 40, "hours": "08:30 – 19:00"
+  },
+  {
+    "id": "room-b-wc1", "buildingId": "bldg-b", "floorId": "bldg-b-f1", "floorLevel": 1, "navNodeId": "n-b1-wc",
+    "code": "B-W1", "name": "Washrooms B-F1 (Accessible)", "category": "washroom", "department": "Facilities",
+    "aliases": ["restroom", "toilet", "bathroom", "wc"],
+    "centerM": { "x": 24, "y": 43 },
+    "polygonM": [{ "x": 21, "y": 38 }, { "x": 27, "y": 38 }, { "x": 27, "y": 48 }, { "x": 21, "y": 48 }],
+    "isAccessible": true, "hours": "07:00 – 22:00"
+  },
+  {
+    "id": "room-b-exit-e", "buildingId": "bldg-b", "floorId": "bldg-b-f1", "floorLevel": 1, "navNodeId": "n-b1-entrance-e",
+    "code": "EX-B", "name": "Emergency Exit B (East)", "category": "exit", "department": "Safety",
+    "aliases": ["exit b", "fire exit"],
+    "centerM": { "x": 69, "y": 30 },
+    "polygonM": [{ "x": 67, "y": 27 }, { "x": 71, "y": 27 }, { "x": 71, "y": 33 }, { "x": 67, "y": 33 }],
+    "isAccessible": true, "hours": "24/7", "isEmergencyTarget": true
+  },
+  {
+    "id": "room-b-chem", "buildingId": "bldg-b", "floorId": "bldg-b-f2", "floorLevel": 2, "navNodeId": "n-b2-chem",
+    "code": "B-203", "name": "Chemistry Lab", "category": "lab", "department": "Chemistry",
+    "aliases": ["chem lab", "organic lab"],
+    "centerM": { "x": 34, "y": 40 },
+    "polygonM": [{ "x": 28, "y": 33 }, { "x": 41, "y": 33 }, { "x": 41, "y": 48 }, { "x": 28, "y": 48 }],
+    "isAccessible": true, "capacity": 36, "hours": "08:30 – 19:00"
+  },
+  {
+    "id": "room-b-201", "buildingId": "bldg-b", "floorId": "bldg-b-f2", "floorLevel": 2, "navNodeId": "n-b2-201",
+    "code": "B-201", "name": "Seminar Hall B-201", "category": "seminar_hall", "department": "Science",
+    "aliases": ["seminar", "b201", "talk hall"],
+    "centerM": { "x": 54, "y": 40 },
+    "polygonM": [{ "x": 42, "y": 32 }, { "x": 68, "y": 32 }, { "x": 68, "y": 48 }, { "x": 42, "y": 48 }],
+    "isAccessible": true, "capacity": 120, "hours": "08:00 – 21:00"
+  },
+  {
+    "id": "room-b-202", "buildingId": "bldg-b", "floorId": "bldg-b-f2", "floorLevel": 2, "navNodeId": "n-b2-202",
+    "code": "B-202", "name": "Quiet Room B-202", "category": "study_room", "department": "Library",
+    "aliases": ["quiet study", "free room", "b202"],
+    "centerM": { "x": 35, "y": 19 },
+    "polygonM": [{ "x": 29, "y": 12 }, { "x": 41, "y": 12 }, { "x": 41, "y": 26 }, { "x": 29, "y": 26 }],
+    "isAccessible": true, "capacity": 14, "hours": "08:00 – 22:00", "isFreeRoomCandidate": true
+  },
+  {
+    "id": "room-b-lounge", "buildingId": "bldg-b", "floorId": "bldg-b-f2", "floorLevel": 2, "navNodeId": "n-b2-lounge",
+    "code": "B-204", "name": "Reading Lounge", "category": "library", "department": "Library",
+    "aliases": ["lounge", "reading room"],
+    "centerM": { "x": 54, "y": 19 },
+    "polygonM": [{ "x": 42, "y": 12 }, { "x": 68, "y": 12 }, { "x": 68, "y": 26 }, { "x": 42, "y": 26 }],
+    "isAccessible": true, "capacity": 48, "hours": "08:00 – 22:00", "isFreeRoomCandidate": true
+  },
+  {
+    "id": "room-b-wc2", "buildingId": "bldg-b", "floorId": "bldg-b-f2", "floorLevel": 2, "navNodeId": "n-b2-wc",
+    "code": "B-W2", "name": "Washrooms B-F2 (Accessible)", "category": "washroom", "department": "Facilities",
+    "aliases": ["restroom", "toilet", "bathroom", "wc"],
+    "centerM": { "x": 24, "y": 43 },
+    "polygonM": [{ "x": 21, "y": 38 }, { "x": 27, "y": 38 }, { "x": 27, "y": 48 }, { "x": 21, "y": 48 }],
+    "isAccessible": true, "hours": "07:00 – 22:00"
+  },
+
+  {
+    "id": "room-c-canteen", "buildingId": "bldg-c", "floorId": "bldg-c-f1", "floorLevel": 1, "navNodeId": "n-c1-canteen",
+    "code": "C-101", "name": "Main Canteen", "category": "canteen", "department": "Dining",
+    "aliases": ["cafeteria", "food court", "mess", "lunch", "eat"],
+    "centerM": { "x": -18, "y": -44 },
+    "polygonM": [{ "x": -33, "y": -53 }, { "x": -4, "y": -53 }, { "x": -4, "y": -36 }, { "x": -33, "y": -36 }],
+    "isAccessible": true, "capacity": 200, "hours": "07:30 – 21:30"
+  },
+  {
+    "id": "room-c-coffee", "buildingId": "bldg-c", "floorId": "bldg-c-f1", "floorLevel": 1, "navNodeId": "n-c1-coffee",
+    "code": "C-102", "name": "Coffee Kiosk", "category": "coffee", "department": "Dining",
+    "aliases": ["cafe", "tea", "espresso", "snacks"],
+    "centerM": { "x": 4, "y": -46 },
+    "polygonM": [{ "x": -2, "y": -53 }, { "x": 11, "y": -53 }, { "x": 11, "y": -39 }, { "x": -2, "y": -39 }],
+    "isAccessible": true, "capacity": 24, "hours": "08:00 – 20:00"
+  },
+  {
+    "id": "room-c-help", "buildingId": "bldg-c", "floorId": "bldg-c-f1", "floorLevel": 1, "navNodeId": "n-c1-help",
+    "code": "C-103", "name": "Admissions & Help Desk", "category": "help_desk", "department": "Administration",
+    "aliases": ["reception", "info desk", "admissions"],
+    "centerM": { "x": 12, "y": -26 },
+    "polygonM": [{ "x": 5, "y": -31 }, { "x": 20, "y": -31 }, { "x": 20, "y": -21 }, { "x": 5, "y": -21 }],
+    "isAccessible": true, "capacity": 20, "hours": "08:30 – 18:00"
+  },
+  {
+    "id": "room-c-fa", "buildingId": "bldg-c", "floorId": "bldg-c-f1", "floorLevel": 1, "navNodeId": "n-c1-fa",
+    "code": "C-FA", "name": "First Aid Station (Central)", "category": "first_aid", "department": "Safety",
+    "aliases": ["medical center", "nurse", "first aid", "emergency care"],
+    "centerM": { "x": 25, "y": -45 },
+    "polygonM": [{ "x": 16, "y": -53 }, { "x": 33, "y": -53 }, { "x": 33, "y": -38 }, { "x": 16, "y": -38 }],
+    "isAccessible": true, "capacity": 8, "hours": "24/7", "isEmergencyTarget": true
+  },
+  {
+    "id": "room-c-wc1", "buildingId": "bldg-c", "floorId": "bldg-c-f1", "floorLevel": 1, "navNodeId": "n-c1-wc",
+    "code": "C-W1", "name": "Washrooms C-F1 (Accessible)", "category": "washroom", "department": "Facilities",
+    "aliases": ["restroom", "toilet", "bathroom", "wc"],
+    "centerM": { "x": -26, "y": -26 },
+    "polygonM": [{ "x": -33, "y": -31 }, { "x": -18, "y": -31 }, { "x": -18, "y": -21 }, { "x": -33, "y": -21 }],
+    "isAccessible": true, "hours": "07:00 – 22:30"
+  },
+  {
+    "id": "room-c-exit-w", "buildingId": "bldg-c", "floorId": "bldg-c-f1", "floorLevel": 1, "navNodeId": "n-c1-entrance-w",
+    "code": "EX-C", "name": "Emergency Exit C (West)", "category": "exit", "department": "Safety",
+    "aliases": ["exit c", "fire exit"],
+    "centerM": { "x": -34, "y": -37 },
+    "polygonM": [{ "x": -36, "y": -40 }, { "x": -32, "y": -40 }, { "x": -32, "y": -34 }, { "x": -36, "y": -34 }],
+    "isAccessible": true, "hours": "24/7", "isEmergencyTarget": true
+  },
+  {
+    "id": "room-c-audi", "buildingId": "bldg-c", "floorId": "bldg-c-f2", "floorLevel": 2, "navNodeId": "n-c2-audi",
+    "code": "C-200", "name": "Main Auditorium", "category": "auditorium", "department": "Events",
+    "aliases": ["auditorium", "hall", "stage"],
+    "centerM": { "x": -16, "y": -44 },
+    "polygonM": [{ "x": -33, "y": -53 }, { "x": 1, "y": -53 }, { "x": 1, "y": -36 }, { "x": -33, "y": -36 }],
+    "isAccessible": true, "capacity": 350, "hours": "08:00 – 22:00"
+  },
+  {
+    "id": "room-c-201", "buildingId": "bldg-c", "floorId": "bldg-c-f2", "floorLevel": 2, "navNodeId": "n-c2-201",
+    "code": "C-201", "name": "Innovation Room C-201", "category": "study_room", "department": "Student Affairs",
+    "aliases": ["free room", "collab", "c201", "hackathon room"],
+    "centerM": { "x": 14, "y": -44 },
+    "polygonM": [{ "x": 4, "y": -53 }, { "x": 24, "y": -53 }, { "x": 24, "y": -36 }, { "x": 4, "y": -36 }],
+    "isAccessible": true, "capacity": 24, "hours": "08:00 – 22:00", "isFreeRoomCandidate": true
+  },
+  {
+    "id": "room-c-club", "buildingId": "bldg-c", "floorId": "bldg-c-f2", "floorLevel": 2, "navNodeId": "n-c2-club",
+    "code": "C-202", "name": "Student Club Office", "category": "office", "department": "Student Affairs",
+    "aliases": ["clubs", "student council"],
+    "centerM": { "x": 27, "y": -26 },
+    "polygonM": [{ "x": 21, "y": -32 }, { "x": 33, "y": -32 }, { "x": 33, "y": -21 }, { "x": 21, "y": -21 }],
+    "isAccessible": true, "capacity": 16, "hours": "09:00 – 20:00"
+  },
+  {
+    "id": "room-c-wc2", "buildingId": "bldg-c", "floorId": "bldg-c-f2", "floorLevel": 2, "navNodeId": "n-c2-wc",
+    "code": "C-W2", "name": "Washrooms C-F2 (Accessible)", "category": "washroom", "department": "Facilities",
+    "aliases": ["restroom", "toilet", "bathroom", "wc"],
+    "centerM": { "x": -26, "y": -26 },
+    "polygonM": [{ "x": -33, "y": -31 }, { "x": -18, "y": -31 }, { "x": -18, "y": -21 }, { "x": -33, "y": -21 }],
+    "isAccessible": true, "hours": "07:00 – 22:30"
+  },
+
+  {
+    "id": "poi-parking-p1", "buildingId": null, "floorId": null, "floorLevel": 1, "navNodeId": "n-out-p1",
+    "code": "P1", "name": "Parking Lot P1 (General)", "category": "parking", "department": "Campus Transit",
+    "aliases": ["parking", "car park", "bike parking", "p1"],
+    "centerM": { "x": -85, "y": -21 },
+    "polygonM": [{ "x": -96, "y": -38 }, { "x": -74, "y": -38 }, { "x": -74, "y": -4 }, { "x": -96, "y": -4 }],
+    "isAccessible": true, "capacity": 120, "hours": "24/7"
+  },
+  {
+    "id": "poi-parking-p2", "buildingId": null, "floorId": null, "floorLevel": 1, "navNodeId": "n-out-p2",
+    "code": "P2", "name": "Parking Lot P2 (Accessible & EV)", "category": "parking", "department": "Campus Transit",
+    "aliases": ["accessible parking", "ev charging", "p2", "disabled parking"],
+    "centerM": { "x": 85, "y": -21 },
+    "polygonM": [{ "x": 74, "y": -38 }, { "x": 96, "y": -38 }, { "x": 96, "y": -4 }, { "x": 74, "y": -4 }],
+    "isAccessible": true, "capacity": 40, "hours": "24/7"
+  },
+  {
+    "id": "poi-ap-1", "buildingId": null, "floorId": null, "floorLevel": 1, "navNodeId": "n-out-ap1",
+    "code": "AP-1", "name": "Assembly Point AP-1 (North Lawn)", "category": "assembly_point", "department": "Safety",
+    "aliases": ["assembly", "muster point", "safe zone", "evacuation"],
+    "centerM": { "x": 0, "y": 64 },
+    "polygonM": [{ "x": -12, "y": 58 }, { "x": 12, "y": 58 }, { "x": 12, "y": 70 }, { "x": -12, "y": 70 }],
+    "isAccessible": true, "hours": "24/7", "isEmergencyTarget": true
+  },
+  {
+    "id": "poi-ap-2", "buildingId": null, "floorId": null, "floorLevel": 1, "navNodeId": "n-out-ap2",
+    "code": "AP-2", "name": "Assembly Point AP-2 (South Court)", "category": "assembly_point", "department": "Safety",
+    "aliases": ["assembly", "muster point", "safe zone", "evacuation"],
+    "centerM": { "x": 0, "y": -70 },
+    "polygonM": [{ "x": -12, "y": -76 }, { "x": 12, "y": -76 }, { "x": 12, "y": -64 }, { "x": -12, "y": -64 }],
+    "isAccessible": true, "hours": "24/7", "isEmergencyTarget": true
+  },
+  {
+    "id": "poi-main-gate", "buildingId": null, "floorId": null, "floorLevel": 1, "navNodeId": "n-out-main-gate",
+    "code": "GATE-1", "name": "Main Gate", "category": "entrance", "department": "Campus Entry",
+    "aliases": ["main gate", "entrance", "campus gate", "front gate", "gate 1", "start"],
+    "centerM": { "x": 0, "y": -88 },
+    "polygonM": [{ "x": -14, "y": -92 }, { "x": 14, "y": -92 }, { "x": 14, "y": -84 }, { "x": -14, "y": -84 }],
+    "isAccessible": true, "hours": "24/7"
+  }
+]

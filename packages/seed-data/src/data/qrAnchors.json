@@ -1,0 +1,14 @@
+[
+  { "id": "qr-1", "shortCode": "A-F1-MAIN", "navNodeId": "n-a1-entrance-s", "buildingId": "bldg-a", "floorLevel": 1, "headingDeg": 0, "mountDescription": "Building A South Main Entrance foyer", "isActive": true },
+  { "id": "qr-2", "shortCode": "A-F1-LIFT", "navNodeId": "n-a1-lift", "buildingId": "bldg-a", "floorLevel": 1, "headingDeg": 270, "mountDescription": "Building A Floor 1 Lift Lobby", "isActive": true },
+  { "id": "qr-3", "shortCode": "A-F2-LIFT", "navNodeId": "n-a2-lift", "buildingId": "bldg-a", "floorLevel": 2, "headingDeg": 270, "mountDescription": "Building A Floor 2 Lift Lobby", "isActive": true },
+  { "id": "qr-4", "shortCode": "A-F2-BRDG", "navNodeId": "n-a2-bridge", "buildingId": "bldg-a", "floorLevel": 2, "headingDeg": 90, "mountDescription": "Skybridge West Gate (Bldg A side)", "isActive": true },
+  { "id": "qr-5", "shortCode": "B-F1-MAIN", "navNodeId": "n-b1-entrance-s", "buildingId": "bldg-b", "floorLevel": 1, "headingDeg": 0, "mountDescription": "Building B South Ramp Entrance", "isActive": true },
+  { "id": "qr-6", "shortCode": "B-F1-LIFT", "navNodeId": "n-b1-lift", "buildingId": "bldg-b", "floorLevel": 1, "headingDeg": 90, "mountDescription": "Building B Floor 1 Lift Lobby", "isActive": true },
+  { "id": "qr-7", "shortCode": "B-F2-LIFT", "navNodeId": "n-b2-lift", "buildingId": "bldg-b", "floorLevel": 2, "headingDeg": 90, "mountDescription": "Building B Floor 2 Lift Lobby", "isActive": true },
+  { "id": "qr-8", "shortCode": "B-F2-BRDG", "navNodeId": "n-b2-bridge", "buildingId": "bldg-b", "floorLevel": 2, "headingDeg": 270, "mountDescription": "Skybridge East Gate (Bldg B side)", "isActive": true },
+  { "id": "qr-9", "shortCode": "C-F1-MAIN", "navNodeId": "n-c1-entrance-n", "buildingId": "bldg-c", "floorLevel": 1, "headingDeg": 180, "mountDescription": "Student Hub North Main Entrance", "isActive": true },
+  { "id": "qr-10", "shortCode": "C-F1-LIFT", "navNodeId": "n-c1-lift", "buildingId": "bldg-c", "floorLevel": 1, "headingDeg": 180, "mountDescription": "Student Hub Floor 1 Lift Lobby", "isActive": true },
+  { "id": "qr-11", "shortCode": "C-F2-LIFT", "navNodeId": "n-c2-lift", "buildingId": "bldg-c", "floorLevel": 2, "headingDeg": 180, "mountDescription": "Student Hub Floor 2 Lift Lobby", "isActive": true },
+  { "id": "qr-12", "shortCode": "PLAZA-CTR", "navNodeId": "n-out-plaza", "buildingId": null, "floorLevel": 1, "headingDeg": 0, "mountDescription": "Central Plaza Directory Kiosk", "isActive": true }
+]

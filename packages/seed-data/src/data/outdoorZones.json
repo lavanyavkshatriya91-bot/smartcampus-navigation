@@ -1,0 +1,65 @@
+[
+  {
+    "id": "zone-plaza",
+    "name": "Central Plaza",
+    "kind": "plaza",
+    "polygonM": [{ "x": -18, "y": -10 }, { "x": 18, "y": -10 }, { "x": 18, "y": 14 }, { "x": -18, "y": 14 }]
+  },
+  {
+    "id": "zone-north-lawn",
+    "name": "North Lawn (AP-1)",
+    "kind": "assembly_point",
+    "polygonM": [{ "x": -22, "y": 56 }, { "x": 22, "y": 56 }, { "x": 22, "y": 72 }, { "x": -22, "y": 72 }]
+  },
+  {
+    "id": "zone-south-court",
+    "name": "South Court (AP-2)",
+    "kind": "assembly_point",
+    "polygonM": [{ "x": -20, "y": -78 }, { "x": 20, "y": -78 }, { "x": 20, "y": -62 }, { "x": -20, "y": -62 }]
+  },
+  {
+    "id": "zone-arcade-ab",
+    "name": "Covered Arcade A–B",
+    "kind": "covered_arcade",
+    "isCovered": true,
+    "polygonM": [{ "x": -20, "y": 27 }, { "x": 20, "y": 27 }, { "x": 20, "y": 33 }, { "x": -20, "y": 33 }]
+  },
+  {
+    "id": "zone-arcade-ac",
+    "name": "Covered Arcade West (A–C)",
+    "kind": "covered_arcade",
+    "isCovered": true,
+    "polygonM": [{ "x": -48, "y": 10 }, { "x": -42, "y": 10 }, { "x": -42, "y": -16 }, { "x": -4, "y": -20 }, { "x": -4, "y": -14 }, { "x": -36, "y": -11 }, { "x": -48, "y": -11 }]
+  },
+  {
+    "id": "zone-arcade-bc",
+    "name": "Covered Arcade East (B–C)",
+    "kind": "covered_arcade",
+    "isCovered": true,
+    "polygonM": [{ "x": 32, "y": 10 }, { "x": 38, "y": 10 }, { "x": 38, "y": -16 }, { "x": 4, "y": -20 }, { "x": 4, "y": -14 }, { "x": 32, "y": -11 }]
+  },
+  {
+    "id": "zone-parking-p1",
+    "name": "Parking Lot P1 (General)",
+    "kind": "parking",
+    "polygonM": [{ "x": -98, "y": -40 }, { "x": -72, "y": -40 }, { "x": -72, "y": -2 }, { "x": -98, "y": -2 }]
+  },
+  {
+    "id": "zone-parking-p2",
+    "name": "Parking Lot P2 (Accessible & EV)",
+    "kind": "parking",
+    "polygonM": [{ "x": 72, "y": -40 }, { "x": 98, "y": -40 }, { "x": 98, "y": -2 }, { "x": 72, "y": -2 }]
+  },
+  {
+    "id": "zone-west-lawn",
+    "name": "West Quad Lawn",
+    "kind": "lawn",
+    "polygonM": [{ "x": -68, "y": -52 }, { "x": -42, "y": -52 }, { "x": -42, "y": -22 }, { "x": -68, "y": -22 }]
+  },
+  {
+    "id": "zone-east-lawn",
+    "name": "East Quad Lawn",
+    "kind": "lawn",
+    "polygonM": [{ "x": 42, "y": -52 }, { "x": 68, "y": -52 }, { "x": 68, "y": -22 }, { "x": 42, "y": -22 }]
+  }
+]

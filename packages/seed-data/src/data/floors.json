@@ -1,0 +1,50 @@
+[
+  {
+    "id": "bldg-a-f1",
+    "buildingId": "bldg-a",
+    "levelNumber": 1,
+    "label": "Floor 1",
+    "elevationM": 0,
+    "outlineM": [{ "x": -70, "y": 10 }, { "x": -20, "y": 10 }, { "x": -20, "y": 50 }, { "x": -70, "y": 50 }]
+  },
+  {
+    "id": "bldg-a-f2",
+    "buildingId": "bldg-a",
+    "levelNumber": 2,
+    "label": "Floor 2",
+    "elevationM": 4.5,
+    "outlineM": [{ "x": -70, "y": 10 }, { "x": -20, "y": 10 }, { "x": -20, "y": 50 }, { "x": -70, "y": 50 }]
+  },
+  {
+    "id": "bldg-b-f1",
+    "buildingId": "bldg-b",
+    "levelNumber": 1,
+    "label": "Floor 1",
+    "elevationM": 0,
+    "outlineM": [{ "x": 20, "y": 10 }, { "x": 70, "y": 10 }, { "x": 70, "y": 50 }, { "x": 20, "y": 50 }]
+  },
+  {
+    "id": "bldg-b-f2",
+    "buildingId": "bldg-b",
+    "levelNumber": 2,
+    "label": "Floor 2",
+    "elevationM": 4.5,
+    "outlineM": [{ "x": 20, "y": 10 }, { "x": 70, "y": 10 }, { "x": 70, "y": 50 }, { "x": 20, "y": 50 }]
+  },
+  {
+    "id": "bldg-c-f1",
+    "buildingId": "bldg-c",
+    "levelNumber": 1,
+    "label": "Floor 1",
+    "elevationM": 0,
+    "outlineM": [{ "x": -35, "y": -55 }, { "x": 35, "y": -55 }, { "x": 35, "y": -20 }, { "x": -35, "y": -20 }]
+  },
+  {
+    "id": "bldg-c-f2",
+    "buildingId": "bldg-c",
+    "levelNumber": 2,
+    "label": "Floor 2",
+    "elevationM": 4.5,
+    "outlineM": [{ "x": -35, "y": -55 }, { "x": 35, "y": -55 }, { "x": 35, "y": -20 }, { "x": -35, "y": -20 }]
+  }
+]
