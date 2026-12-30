@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build -w @scn/shared-types && npm run build -w @scn/seed-data && npm run build -w @scn/shared-routing && npm run build -w @scn/web",
+  "outputDirectory": "apps/web/dist",
+  "installCommand": "npm install",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

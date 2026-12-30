@@ -10,6 +10,8 @@
     "preview": "vite preview --port 5173"
   },
   "dependencies": {
+    "@scn/seed-data": "*",
+    "@scn/shared-routing": "*",
     "@scn/shared-types": "*",
     "@types/three": "^0.188.0",
     "lucide-react": "^0.400.0",

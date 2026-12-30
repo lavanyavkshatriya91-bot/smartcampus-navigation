@@ -32,9 +32,11 @@ import type {
 } from '@scn/shared-types';
 import {
   fetchCampusBundle,
+  getStreamUrl,
   requestRoute,
   RouteApiError,
   toggleClosure,
+  USE_REMOTE_API,
   type RouteBlockedPayload,
 } from './api';
 import { CampusMap2D, type MapPickMode } from './components/CampusMap2D';
@@ -128,9 +130,13 @@ export function App() {
     };
   }, []);
 
-  // Real-time SSE stream for closure updates
+  // Real-time SSE stream for closure updates (only when backed by remote API)
   useEffect(() => {
-    const es = new EventSource('/api/v1/stream');
+    if (!USE_REMOTE_API) {
+      setSseConnected(true);
+      return;
+    }
+    const es = new EventSource(getStreamUrl());
     es.addEventListener('connected', () => setSseConnected(true));
     es.addEventListener('closure.updated', (ev) => {
       try {
@@ -337,9 +343,15 @@ export function App() {
           <div className="header-actions">
             <span
               className={`live-pill ${sseConnected ? 'online' : 'offline'}`}
-              title={sseConnected ? 'Live closure stream connected' : 'Reconnecting to live stream'}
+              title={
+                USE_REMOTE_API
+                  ? sseConnected
+                    ? 'Live closure stream connected'
+                    : 'Reconnecting to live stream'
+                  : 'Running standalone in-browser routing engine'
+              }
             >
-              <i /> {sseConnected ? 'Live' : 'Sync'}
+              <i /> {USE_REMOTE_API ? (sseConnected ? 'Live' : 'Sync') : 'Ready'}
             </span>
             <button
               type="button"
